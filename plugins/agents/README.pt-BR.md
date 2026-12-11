@@ -1,5 +1,7 @@
 # agents
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/k8adev)
+
 [English](README.md)
 
 Uma escada de cinco agentes pro Claude Code e pro Codex, ordenada pela complexidade da tarefa.

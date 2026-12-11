@@ -1,5 +1,7 @@
 # linear
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-ea4aaa?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/k8adev)
+
 [Português](README.pt-BR.md)
 
 Skills for the Linear issue lifecycle, built for a continuous development flow where humans and agents work in harmony. They run on Claude Code and Codex.
