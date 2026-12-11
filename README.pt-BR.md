@@ -13,3 +13,5 @@ Aqui estão os agents, skills e tudo o que uso pra acelerar com IA o trabalho qu
 ## Plugins
 
 **[agents](plugins/agents/README.md)** é um time pequeno de cinco agentes, organizado por quanto julgamento o trabalho exige, não por cargos como num time de verdade, mais uma skill `orchestrate` que diz qual chamar.
+
+**[linear](plugins/linear/README.pt-BR.md)** é um conjunto de skills genéricas para o ciclo de vida das issues do Linear (criar, atualizar, fechar e Project updates), em que as regras da sua organização sempre vêm primeiro.

@@ -1,0 +1,8 @@
+{
+  "name": "linear",
+  "version": "0.1.0",
+  "description": "Linear issue lifecycle skills (create, update, close, Project update), generic and company-agnostic, with a contract for an organization layer to inject its own rules.",
+  "author": {
+    "name": "Keit Ollé"
+  }
+}

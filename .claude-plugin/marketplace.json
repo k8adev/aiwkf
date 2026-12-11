@@ -4,14 +4,19 @@
     "name": "Keit Ollé"
   },
   "metadata": {
-    "description": "Generic complexity-ladder agents for Claude Code and Codex.",
-    "version": "0.2.6"
+    "description": "Generic agents and workflow plugins for Claude Code and Codex.",
+    "version": "0.3.0"
   },
   "plugins": [
     {
       "name": "agents",
       "source": "./plugins/agents",
       "description": "A five-agent complexity ladder (Operator, Researcher, Builder, Specialist, Reviewer) with matching Codex TOML profiles hand-written from the same source."
+    },
+    {
+      "name": "linear",
+      "source": "./plugins/linear",
+      "description": "Generic Linear issue lifecycle skills (issue-create, issue-update, issue-close, project-update) with a contract for an organization layer to inject its own rules."
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "linear",
+  "version": "0.1.0",
+  "description": "Linear issue lifecycle skills (create, update, close, Project update), generic and company-agnostic, with a contract for an organization layer to inject its own rules.",
+  "author": {
+    "name": "Keit Ollé"
+  },
+  "repository": "https://github.com/k8adev/aiwkf",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Linear",
+        "shortDescription": "Create, update and close Linear issues, and post Project updates.",
+        "longDescription": "Generic skills for the Linear issue lifecycle: issue-create writes parent issues, sub-issues and Projects from the workspace templates, issue-update records state and the development trail, issue-close verifies a done-gate and finalizes with a handoff, and project-update posts a Project update with health. Shared rules live in one context file; an organization layer can inject its own rules on top.",
+        "developerName": "Keit Ollé",
+        "category": "Productivity",
+        "defaultPrompt": [
+          "Create issues for this plan",
+          "Move this issue to In Review and log the decision",
+          "Close this issue and post a Project update"
+        ],
+        "capabilities": [
+          "issue-tracking",
+          "project-updates"
+        ]
+      }
+    }
+  }
+}
